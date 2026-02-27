@@ -1,0 +1,32 @@
+{
+  "survey": {
+    "title": "Survey",
+    "next": "Next",
+    "prev": "Back",
+    "submit": "Submit",
+    "step": "Step",
+    "of": "/",
+    "required": "Required",
+    "optional": "Optional",
+    "selectOne": "Select one",
+    "selectMultiple": "Select up to {{max}}",
+    "freeText": "Please share your thoughts",
+    "thankYou": "Thank you for your response!",
+    "generating": "Generating your review...",
+    "reviewReady": "Your review is ready!",
+    "copyReview": "Copy Review",
+    "copied": "Copied!",
+    "postToGoogle": "Post Review on Google",
+    "postGuide": "Paste the copied review into the Google Maps review section"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back"
+  }
+}

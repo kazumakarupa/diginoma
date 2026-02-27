@@ -1,0 +1,32 @@
+{
+  "survey": {
+    "title": "アンケート",
+    "next": "次へ",
+    "prev": "戻る",
+    "submit": "回答を送信",
+    "step": "ステップ",
+    "of": "/",
+    "required": "必須",
+    "optional": "任意",
+    "selectOne": "1つ選択してください",
+    "selectMultiple": "{{max}}つまで選択できます",
+    "freeText": "ご自由にお書きください",
+    "thankYou": "ご回答ありがとうございました！",
+    "generating": "口コミ文章を生成しています...",
+    "reviewReady": "口コミ文章が完成しました！",
+    "copyReview": "口コミをコピー",
+    "copied": "コピーしました！",
+    "postToGoogle": "Googleに口コミを投稿する",
+    "postGuide": "上のボタンでコピーした口コミを、Googleマップのレビュー欄に貼り付けてください"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "create": "作成",
+    "back": "戻る"
+  }
+}

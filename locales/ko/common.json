@@ -1,0 +1,32 @@
+{
+  "survey": {
+    "title": "설문조사",
+    "next": "다음",
+    "prev": "뒤로",
+    "submit": "제출",
+    "step": "단계",
+    "of": "/",
+    "required": "필수",
+    "optional": "선택",
+    "selectOne": "하나를 선택해주세요",
+    "selectMultiple": "최대 {{max}}개 선택 가능",
+    "freeText": "자유롭게 작성해주세요",
+    "thankYou": "설문에 응해주셔서 감사합니다!",
+    "generating": "리뷰를 생성하고 있습니다...",
+    "reviewReady": "리뷰가 완성되었습니다!",
+    "copyReview": "리뷰 복사",
+    "copied": "복사되었습니다!",
+    "postToGoogle": "Google에 리뷰 작성하기",
+    "postGuide": "복사한 리뷰를 Google Maps 리뷰란에 붙여넣어 주세요"
+  },
+  "common": {
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "수정",
+    "create": "생성",
+    "back": "뒤로"
+  }
+}
